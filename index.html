@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResQNet - Disaster Response</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🚨 ResQNet</h1>
+        <p>Offline-First AI Disaster Response System</p>
+    </header>
+
+    <main>
+
+        <div class="status" id="status">
+            📶 Checking connection...
+        </div>
+
+        <button class="sos-btn" onclick="sendSOS()">
+            🚨 SEND SOS
+        </button>
+
+        <section class="features">
+
+            <div class="card" onclick="openShelter()">
+    🏫
+    <h3>Find Shelter</h3>
+    <p>View nearby emergency shelters.</p>
+</div>
+
+            <div class="card">
+                🏥
+                <h3>Hospitals</h3>
+                <p>Find emergency medical support.</p>
+            </div>
+
+            <div class="card">
+                ☎️
+                <h3>Emergency Contacts</h3>
+                <p>Access important emergency numbers.</p>
+            </div>
+
+            <div class="card">
+                🗺️
+                <h3>Offline Map</h3>
+                <p>Access saved emergency locations.</p>
+            </div>
+
+            <div class="card">
+                📖
+                <h3>Safety Guide</h3>
+                <p>View disaster safety instructions.</p>
+            </div>
+
+            <div class="card">
+                🤖
+                <h3>AI Assistant</h3>
+                <p>Get emergency guidance.</p>
+            </div>
+
+        </section>
+<section id="shelterPage" class="shelter-page">
+
+    <button class="back-btn" onclick="closeShelter()">
+        ← Back
+    </button>
+
+    <h2>🏫 Emergency Shelters</h2>
+
+    <p class="offline-note">
+        📦 Offline shelter information available
+    </p>
+
+    <div class="shelter-list">
+
+        <div class="shelter">
+            <h3>🏫 Government Higher Secondary School</h3>
+            <p>📍 Distance: 1.8 km</p>
+            <p>👥 Capacity: 500 people</p>
+            <span>🟢 Available</span>
+        </div>
+
+        <div class="shelter">
+            <h3>🏫 Community Relief Center</h3>
+            <p>📍 Distance: 2.4 km</p>
+            <p>👥 Capacity: 300 people</p>
+            <span>🟢 Available</span>
+        </div>
+
+        <div class="shelter">
+            <h3>🏫 Municipal Emergency Shelter</h3>
+            <p>📍 Distance: 3.1 km</p>
+            <p>👥 Capacity: 700 people</p>
+            <span>🟡 Limited Space</span>
+        </div>
+
+    </div>
+
+</section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
